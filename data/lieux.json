@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "schoelcher",
+  "nom": {
+   "fr": "Bibliothèque Schœlcher",
+   "en": "Bibliothèque Schœlcher"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.60485,
+  "lon": -61.06806,
+  "osm": "Bibliothèque Schoelcher, 1, Rue de la Liberté, Pointe Simon, Fort-de-France, Martinique, 9"
+ },
+ {
+  "id": "cathedrale-fdf",
+  "nom": {
+   "fr": "Cathédrale Saint-Louis",
+   "en": "Cathédrale Saint-Louis"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.60427,
+  "lon": -61.06996,
+  "osm": "Cathédrale Saint-Louis, Rue Victor Schoelcher, Pointe Simon, Fort-de-France, Martinique, 9"
+ },
+ {
+  "id": "fort-saint-louis",
+  "nom": {
+   "fr": "Fort Saint-Louis",
+   "en": "Fort Saint-Louis"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "communes"
+  ],
+  "lat": 14.59971,
+  "lon": -61.06633,
+  "osm": "Fort Saint-Louis, Boulevard Alfassa, Pointe Simon, Fort-de-France, Martinique, 97200, Fran"
+ },
+ {
+  "id": "sacre-coeur",
+  "nom": {
+   "fr": "Sacré-Cœur de Balata",
+   "en": "Sacré-Cœur de Balata"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.64916,
+  "lon": -61.07888,
+  "osm": "Église du Sacré-Coeur de Balata, Route de Balata, Balata, Fort-de-France, Martinique, 9723"
+ },
+ {
+  "id": "jardin-balata",
+  "nom": {
+   "fr": "Jardin de Balata",
+   "en": "Balata garden"
+  },
+  "ile": "m",
+  "cat": "vue",
+  "rub": [
+   "panoramas"
+  ],
+  "lat": 14.67105,
+  "lon": -61.09197,
+  "osm": "Jardin de Balata, Balata Nord, Fort-de-France, Martinique, France"
+ },
+ {
+  "id": "grand-marche",
+  "nom": {
+   "fr": "Grand Marché de Fort-de-France",
+   "en": "Grand Marché de Fort-de-France"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "tables"
+  ],
+  "lat": 14.60533,
+  "lon": -61.07192,
+  "osm": "Grand Marché, Rue Isambert, Pointe Simon, Fort-de-France, Martinique, 97200, France"
+ },
+ {
+  "id": "memorial-1902",
+  "nom": {
+   "fr": "Mémorial de la catastrophe de 1902",
+   "en": "Memorial of the 1902 disaster"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "pelee"
+  ],
+  "lat": 14.74575,
+  "lon": -61.17631,
+  "osm": "Musée Vulcanologique Franck A. Perret, Rue Victor Hugo, Saint-Pierre, Martinique, 97250, F"
+ },
+ {
+  "id": "theatre-st-pierre",
+  "nom": {
+   "fr": "Ruines du théâtre de Saint-Pierre",
+   "en": "Ruins of the Saint-Pierre theatre"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "pelee"
+  ],
+  "lat": 14.74687,
+  "lon": -61.17601,
+  "osm": "Ancien théâtre, Rue Victor Hugo, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "ceron",
+  "nom": {
+   "fr": "Habitation Céron",
+   "en": "Habitation Céron"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.83141,
+  "lon": -61.22402,
+  "osm": "Habitation Céron, Anse Belleville, Le Prêcheur, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "anse-latouche",
+  "nom": {
+   "fr": "Habitation Anse Latouche",
+   "en": "Habitation Anse Latouche"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.73191,
+  "lon": -61.17659,
+  "osm": "Zoo de Martinique, Route des Bénédictines, Le Trou, Le Carbet, Saint-Pierre, Martinique, 9"
+ },
+ {
+  "id": "clement",
+  "nom": {
+   "fr": "Habitation Clément",
+   "en": "Habitation Clément"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.60203,
+  "lon": -60.90766,
+  "osm": "Habitation Clément, D 6, Le François, Le Marin, Martinique, 97240, France"
+ },
+ {
+  "id": "pagerie",
+  "nom": {
+   "fr": "Domaine de la Pagerie",
+   "en": "Domaine de la Pagerie"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.53103,
+  "lon": -61.04872,
+  "osm": "Musée de l'Impératrice Joséphine, D 38, La Pagerie, Les Trois-Îlets, Le Marin, Martinique,"
+ },
+ {
+  "id": "maison-canne",
+  "nom": {
+   "fr": "Maison de la Canne",
+   "en": "Maison de la Canne"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.5328,
+  "lon": -61.02312,
+  "osm": "Maison de la Canne, D 7, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+ },
+ {
+  "id": "savane",
+  "nom": {
+   "fr": "La Savane des esclaves",
+   "en": "La Savane des esclaves"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "savane"
+  ],
+  "lat": 14.52649,
+  "lon": -61.04139,
+  "osm": "La Savane des Esclaves, La Pagerie, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+ },
+ {
+  "id": "ecomusee",
+  "nom": {
+   "fr": "Écomusée de Martinique",
+   "en": "Écomusée de Martinique"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.46031,
+  "lon": -60.90945,
+  "osm": "Ecomusée de Martinique, Route Chefs Caraïbes, Anse Figuier, Rivière-Pilote, Le Marin, Mart"
+ },
+ {
+  "id": "cap110",
+  "nom": {
+   "fr": "Mémorial Cap 110",
+   "en": "Mémorial Cap 110"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "esclavage"
+  ],
+  "lat": 14.46424,
+  "lon": -61.0464,
+  "osm": "Mémorial Cap 110, Promenade Aimé Césaire, Le Diamant, Le Marin, Martinique, 97223, France"
+ },
+ {
+  "id": "rocher-diamant",
+  "nom": {
+   "fr": "Rocher du Diamant",
+   "en": "Rocher du Diamant"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer",
+   "faune"
+  ],
+  "lat": 14.44324,
+  "lon": -61.03915,
+  "osm": "Rocher du Diamant, Le Diamant, Le Marin, Martinique, 97223, France"
+ },
+ {
+  "id": "pelee",
+  "nom": {
+   "fr": "Montagne Pelée",
+   "en": "Montagne Pelée"
+  },
+  "ile": "m",
+  "cat": "vue",
+  "rub": [
+   "randonnees",
+   "faune"
+  ],
+  "lat": 14.81092,
+  "lon": -61.16638,
+  "osm": "Montagne Pelée, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "caravelle",
+  "nom": {
+   "fr": "Presqu’île de la Caravelle",
+   "en": "Caravelle peninsula"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees",
+   "faune"
+  ],
+  "lat": 14.76763,
+  "lon": -60.88985,
+  "osm": "Château Dubuc, Chemin Bois Dubuc, La Trinité, Martinique, 97220, France"
+ },
+ {
+  "id": "anse-couleuvre",
+  "nom": {
+   "fr": "Anse Couleuvre",
+   "en": "Anse Couleuvre"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 14.84734,
+  "lon": -61.20829,
+  "osm": "Anse Couleuvre, Le Prêcheur, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "anse-caritan",
+  "nom": {
+   "fr": "Anse Caritan (trace des Caps)",
+   "en": "Anse Caritan (Caps trail)"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 14.4243,
+  "lon": -60.88847,
+  "osm": "Anse Caritan, Sentier de la Pointe Dunkerque, Sainte-Anne, Le Marin, Martinique, 97227, Fr"
+ },
+ {
+  "id": "grand-riviere",
+  "nom": {
+   "fr": "Grand-Rivière",
+   "en": "Grand-Rivière"
+  },
+  "ile": "m",
+  "cat": "vue",
+  "rub": [
+   "panoramas",
+   "faune"
+  ],
+  "lat": 14.84703,
+  "lon": -61.17985,
+  "osm": "Grand'Rivière, La Trinité, Martinique, 97218, France"
+ },
+ {
+  "id": "memorial-acte",
+  "nom": {
+   "fr": "Mémorial ACTe",
+   "en": "Mémorial ACTe"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "esclavage",
+   "communes_gp",
+   "panama"
+  ],
+  "lat": 16.23155,
+  "lon": -61.53425,
+  "osm": "Mémorial ACTe, Rue Raspail, Darboussier, Pointe-à-Pitre, Guadeloupe, 97110, France"
+ },
+ {
+  "id": "musarth",
+  "nom": {
+   "fr": "Musarth (musée Schœlcher)",
+   "en": "Musarth (musée Schœlcher)"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "communes_gp"
+  ],
+  "lat": 16.23755,
+  "lon": -61.53773,
+  "osm": "Musée Schoelcher, Rue Peynier, Centre-Ville, Pointe-à-Pitre, Guadeloupe, 97110, France"
+ },
+ {
+  "id": "marche-st-antoine",
+  "nom": {
+   "fr": "Marché Saint-Antoine",
+   "en": "Marché Saint-Antoine"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "tables",
+   "communes_gp"
+  ],
+  "lat": 16.23732,
+  "lon": -61.53662,
+  "osm": "Marché central couvert, Rue Saint-John Perse, Centre-Ville, Pointe-à-Pitre, Guadeloupe, 97"
+ },
+ {
+  "id": "fleur-epee",
+  "nom": {
+   "fr": "Fort Fleur d’Épée",
+   "en": "Fort Fleur d’Épée"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "communes_gp"
+  ],
+  "lat": 16.21683,
+  "lon": -61.51294,
+  "osm": "Fort Fleur d'Épée, Rue Paul Valentino, Bas du Fort, Poucet, Le Gosier, Pointe-à-Pitre, Gua"
+ },
+ {
+  "id": "edgar-clerc",
+  "nom": {
+   "fr": "Musée Edgar-Clerc",
+   "en": "Musée Edgar-Clerc"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 16.33965,
+  "lon": -61.37712,
+  "osm": "Musée de la Préhistoire Edgar Clerc, Route de la Plante, Palais Sainte-Marguerite, Le Moul"
+ },
+ {
+  "id": "cimetiere-mae",
+  "nom": {
+   "fr": "Cimetière de Morne-à-l’Eau",
+   "en": "Morne-à-l’Eau cemetery"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 16.32921,
+  "lon": -61.46124,
+  "osm": "Cimetière, Rue du Cimetière, Morne-à-L'eau, Morne-à-l'Eau, Pointe-à-Pitre, Guadeloupe, 971"
+ },
+ {
+  "id": "fort-delgres",
+  "nom": {
+   "fr": "Fort Delgrès",
+   "en": "Fort Delgrès"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites",
+   "revoltes",
+   "communes_gp"
+  ],
+  "lat": 15.98848,
+  "lon": -61.72265,
+  "osm": "Fort Delgrès, Chemin du Petit Canon, Le Carmel, Basse-Terre, Guadeloupe, 97100, France"
+ },
+ {
+  "id": "roches-gravees",
+  "nom": {
+   "fr": "Parc des roches gravées",
+   "en": "Rock carvings park"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 15.97003,
+  "lon": -61.64146,
+  "osm": "Parc Archéologique des Roches Gravées, Trois-Rivières, Basse-Terre, Guadeloupe, 97114, Fra"
+ },
+ {
+  "id": "griveliere",
+  "nom": {
+   "fr": "Habitation La Grivelière",
+   "en": "Habitation La Grivelière"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 16.0717,
+  "lon": -61.72881,
+  "osm": "Habitation La Grivelière, Route de Grand Rivière, Vieux-Habitants, Basse-Terre, Guadeloupe"
+ },
+ {
+  "id": "murat",
+  "nom": {
+   "fr": "Habitation Murat",
+   "en": "Habitation Murat"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 15.8793,
+  "lon": -61.29965,
+  "osm": "Habitation Château Murat, Route de Murat, Murat, Grand-Bourg, Pointe-à-Pitre, Guadeloupe, "
+ },
+ {
+  "id": "fort-napoleon",
+  "nom": {
+   "fr": "Fort Napoléon",
+   "en": "Fort Napoléon"
+  },
+  "ile": "g",
+  "cat": "vue",
+  "rub": [
+   "panoramas"
+  ],
+  "lat": 15.87525,
+  "lon": -61.58226,
+  "osm": "Fort Napoléon, Route du Fort Napoléon, Le Mouillage, Le Marigot, Terre-de-Haut, Basse-Terr"
+ },
+ {
+  "id": "bains-jaunes",
+  "nom": {
+   "fr": "Bains Jaunes (départ de la Soufrière)",
+   "en": "Bains Jaunes (Soufrière trailhead)"
+  },
+  "ile": "g",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 16.03387,
+  "lon": -61.66988,
+  "osm": "Les Bains jaunes, Saint-Claude, Basse-Terre, Guadeloupe, 97120, France"
+ },
+ {
+  "id": "soufriere",
+  "nom": {
+   "fr": "La Soufrière",
+   "en": "La Soufrière"
+  },
+  "ile": "g",
+  "cat": "vue",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 16.04324,
+  "lon": -61.66372,
+  "osm": "La Soufrière, Saint-Claude, Basse-Terre, Guadeloupe, 97120, France"
+ },
+ {
+  "id": "chutes-carbet",
+  "nom": {
+   "fr": "Chutes du Carbet",
+   "en": "Chutes du Carbet"
+  },
+  "ile": "g",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 16.01234,
+  "lon": -61.58881,
+  "osm": "Chutes du Carbet, Route de l'Habituée, Saint-Sauveur, Bananier, Capesterre-Belle-Eau, Bass"
+ },
+ {
+  "id": "grand-etang",
+  "nom": {
+   "fr": "Grand Étang",
+   "en": "Grand Étang"
+  },
+  "ile": "g",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 16.02783,
+  "lon": -61.62924,
+  "osm": "Grand Étang, Capesterre-Belle-Eau, Basse-Terre, Guadeloupe, 97130, France"
+ },
+ {
+  "id": "ecrevisses",
+  "nom": {
+   "fr": "Cascade aux Écrevisses",
+   "en": "Cascade aux Écrevisses"
+  },
+  "ile": "g",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 16.1782,
+  "lon": -61.6815,
+  "osm": "Cascade aux Écrevisses, Petit-Bourg, Basse-Terre, Guadeloupe, 97170, France"
+ },
+ {
+  "id": "mamelle",
+  "nom": {
+   "fr": "Mamelle de Pigeon",
+   "en": "Mamelle de Pigeon"
+  },
+  "ile": "g",
+  "cat": "vue",
+  "rub": [
+   "panoramas"
+  ],
+  "lat": 16.17758,
+  "lon": -61.73563,
+  "osm": "Mamelle de Pigeon, Bouillante, Basse-Terre, Guadeloupe, 97125, France"
+ },
+ {
+  "id": "chateaux",
+  "nom": {
+   "fr": "Pointe des Châteaux",
+   "en": "Pointe des Châteaux"
+  },
+  "ile": "g",
+  "cat": "vue",
+  "rub": [
+   "panoramas",
+   "randonnees"
+  ],
+  "lat": 16.24485,
+  "lon": -61.17372,
+  "osm": "Pointe des Chateaux, Saint-François, Pointe-à-Pitre, Guadeloupe, 97118, France"
+ },
+ {
+  "id": "grande-vigie",
+  "nom": {
+   "fr": "Pointe de la Grande Vigie",
+   "en": "Pointe de la Grande Vigie"
+  },
+  "ile": "g",
+  "cat": "vue",
+  "rub": [
+   "panoramas"
+  ],
+  "lat": 16.51421,
+  "lon": -61.46453,
+  "osm": "Pointe de la Grande Vigie, Anse-Bertrand, Pointe-à-Pitre, Guadeloupe, 97121, France"
+ },
+ {
+  "id": "ilets-pigeon",
+  "nom": {
+   "fr": "Îlets Pigeon (Malendure)",
+   "en": "Îlets Pigeon (Malendure)"
+  },
+  "ile": "g",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 16.1683,
+  "lon": -61.78977,
+  "osm": "Îlets Pigeon, Bouillante, Basse-Terre, Guadeloupe, 97125, France"
+ },
+ {
+  "id": "petite-terre",
+  "nom": {
+   "fr": "Réserve de Petite-Terre",
+   "en": "Petite-Terre nature reserve"
+  },
+  "ile": "g",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 16.17081,
+  "lon": -61.11841,
+  "osm": "Petite-Terre, La Désirade, Pointe-à-Pitre, Guadeloupe, 97127, France"
+ },
+ {
+  "id": "etang-salines",
+  "nom": {
+   "fr": "Étang des Salines",
+   "en": "Étang des Salines"
+  },
+  "ile": "m",
+  "cat": "vue",
+  "rub": [
+   "faune"
+  ],
+  "lat": 14.40389,
+  "lon": -60.86994,
+  "osm": "Étang des Salines, Sainte-Anne, Le Marin, Martinique, 97227, France"
+ },
+ {
+  "id": "ilets-sainte-anne",
+  "nom": {
+   "fr": "Îlets de Sainte-Anne (oiseaux de mer)",
+   "en": "Sainte-Anne islets (seabirds)"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "faune"
+  ],
+  "lat": 14.41759,
+  "lon": -60.83153,
+  "osm": "Îlet Hardy, Sainte-Anne, Le Marin, Martinique, 97227, France"
+ },
+ {
+  "id": "grand-cul-de-sac",
+  "nom": {
+   "fr": "Grand Cul-de-Sac Marin",
+   "en": "Grand Cul-de-Sac Marin"
+  },
+  "ile": "g",
+  "cat": "mer",
+  "rub": [
+   "faune"
+  ],
+  "lat": 16.2859,
+  "lon": -61.58995,
+  "osm": "Grand Cul-de-Sac Marin, Guadeloupe, France"
+ },
+ {
+  "id": "le-moule",
+  "nom": {
+   "fr": "Le Moule",
+   "en": "Le Moule"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 16.33143,
+  "lon": -61.34401,
+  "osm": "Le Moule, Pointe-à-Pitre, Guadeloupe, 97160, France"
+ },
+ {
+  "id": "sainte-rose-gp",
+  "nom": {
+   "fr": "Sainte-Rose (Guadeloupe)",
+   "en": "Sainte-Rose (Guadeloupe)"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 16.33274,
+  "lon": -61.69815,
+  "osm": "Sainte-Rose, Basse-Terre, Guadeloupe, 97115, France"
+ },
+ {
+  "id": "terre-de-bas",
+  "nom": {
+   "fr": "Terre-de-Bas (Les Saintes)",
+   "en": "Terre-de-Bas (Les Saintes)"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 15.84628,
+  "lon": -61.63285,
+  "osm": "Terre-de-Bas, Basse-Terre, Guadeloupe, 97136, France"
+ },
+ {
+  "id": "le-precheur",
+  "nom": {
+   "fr": "Le Prêcheur",
+   "en": "Le Prêcheur"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 14.80171,
+  "lon": -61.22434,
+  "osm": "Le Prêcheur, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "morne-rouge",
+  "nom": {
+   "fr": "Le Morne-Rouge",
+   "en": "Le Morne-Rouge"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 14.77407,
+  "lon": -61.13471,
+  "osm": "Le Morne-Rouge, Saint-Pierre, Martinique, 97260, France"
+ },
+ {
+  "id": "fort-desaix",
+  "nom": {
+   "fr": "Fort Desaix",
+   "en": "Fort Desaix"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "robert"
+  ],
+  "lat": 14.61643,
+  "lon": -61.06537,
+  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
+ },
+ {
+  "id": "savane-fdf",
+  "nom": {
+   "fr": "La Savane",
+   "en": "La Savane park"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "sites",
+   "robert"
+  ],
+  "lat": 14.60312,
+  "lon": -61.0674,
+  "osm": "La Savane, Fort-de-France, Martinique, France"
+ },
+ {
+  "id": "stade-louis-achille",
+  "nom": {
+   "fr": "Stade Louis-Achille",
+   "en": "Stade Louis-Achille"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "pele"
+  ],
+  "lat": 14.6028,
+  "lon": -61.0842,
+  "osm": "Stade Louis Achille, Rue Marie-Thérèse Gertrude, Pointe de la Vierge, Fort-de-France, Mart"
+ },
+ {
+  "id": "lycee-schoelcher",
+  "nom": {
+   "fr": "Lycée Schœlcher",
+   "en": "Lycée Schœlcher"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "fanon"
+  ],
+  "lat": 14.60343,
+  "lon": -61.07598,
+  "osm": "Lycée Schoelcher, Boulevard Robert Attuly, Pointe Simon, Fort-de-France, Martinique, 97200"
+ },
+ {
+  "id": "riviere-pilote",
+  "nom": {
+   "fr": "Rivière-Pilote (Insurrection du Sud, 1870)",
+   "en": "Rivière-Pilote (Southern Insurrection, 1870)"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "revoltes"
+  ],
+  "lat": 14.48695,
+  "lon": -60.90328,
+  "osm": "Rivière-Pilote, Le Marin, Martinique, 97211, France"
+ },
+ {
+  "id": "chalvet",
+  "nom": {
+   "fr": "Chalvet (grève de février 1974)",
+   "en": "Chalvet (February 1974 strike)"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "revoltes"
+  ],
+  "lat": 14.85358,
+  "lon": -61.09328,
+  "osm": "Chalvet, Basse-Pointe, La Trinité, Martinique, 97218, France"
+ },
+ {
+  "id": "vive",
+  "nom": {
+   "fr": "Site amérindien de Vivé",
+   "en": "Vivé Amerindian site"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "premiers"
+  ],
+  "lat": 14.84529,
+  "lon": -61.08609,
+  "osm": "Vivé, Le Lorrain, La Trinité, Martinique, 97214, France"
+ },
+ {
+  "id": "matouba",
+  "nom": {
+   "fr": "Matouba (Delgrès, 28 mai 1802)",
+   "en": "Matouba (Delgrès, 28 May 1802)"
+  },
+  "ile": "g",
+  "cat": "hist",
+  "rub": [
+   "revoltes"
+  ],
+  "lat": 16.04134,
+  "lon": -61.69555,
+  "osm": "Matouba, Saint-Claude, Basse-Terre, Guadeloupe, 97120, France"
+ },
+ {
+  "id": "place-victoire",
+  "nom": {
+   "fr": "Place de la Victoire (mai 1967)",
+   "en": "Place de la Victoire (May 1967)"
+  },
+  "ile": "g",
+  "cat": "hist",
+  "rub": [
+   "repression"
+  ],
+  "lat": 16.23659,
+  "lon": -61.53448,
+  "osm": "Place de la Victoire, Centre-Ville, Pointe-à-Pitre, Guadeloupe, 97110, France"
+ },
+ {
+  "id": "musee-perse",
+  "nom": {
+   "fr": "Musée Saint-John Perse",
+   "en": "Musée Saint-John Perse"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "communes_gp",
+   "litterature"
+  ],
+  "lat": 16.23643,
+  "lon": -61.53584,
+  "osm": "Musée Saint-John Perse, Rue Nozières, Centre-Ville, Pointe-à-Pitre, Guadeloupe, 97110, Fra"
+ },
+ {
+  "id": "musee-cafe",
+  "nom": {
+   "fr": "Musée du café",
+   "en": "Coffee museum"
+  },
+  "ile": "g",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 16.06055,
+  "lon": -61.76014,
+  "osm": "Musée Du Café (Café Chaulet), Chemin du Vieux Pont, le Boulevard, Vieux-Habitants, Basse-T"
+ },
+ {
+  "id": "musee-banane",
+  "nom": {
+   "fr": "Musée de la banane",
+   "en": "Banana museum"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "sites"
+  ],
+  "lat": 14.77627,
+  "lon": -61.01107,
+  "osm": "Musée de la Banane, Impasse du Musée de la Banane, Sainte-Marie, La Trinité, Martinique, 9"
+ },
+ {
+  "id": "piton-lacroix",
+  "nom": {
+   "fr": "Pitons du Carbet (Piton Lacroix)",
+   "en": "Pitons du Carbet (Piton Lacroix)"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees",
+   "faune"
+  ],
+  "lat": 14.69839,
+  "lon": -61.11365,
+  "osm": "Piton Lacroix, Schœlcher, Fort-de-France, Martinique, 97233, France"
+ },
+ {
+  "id": "plateau-boucher",
+  "nom": {
+   "fr": "Plateau Boucher (départ vers les pitons)",
+   "en": "Plateau Boucher (trailhead to the pitons)"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 14.72015,
+  "lon": -61.09827,
+  "osm": "Plateau Boucher, Fonds-Saint-Denis, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "source-attila",
+  "nom": {
+   "fr": "Source Attila",
+   "en": "Attila spring"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 14.71337,
+  "lon": -61.12397,
+  "osm": "Source Attila, Trace de Caplet, Le Morne-Vert, Saint-Pierre, Martinique, 97226, France"
+ },
+ {
+  "id": "anse-gourde",
+  "nom": {
+   "fr": "Anse à la Gourde (départ du sentier)",
+   "en": "Anse à la Gourde (trailhead)"
+  },
+  "ile": "g",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 16.25964,
+  "lon": -61.21586,
+  "osm": "Anse à la Gourde, Saint-François, Pointe-à-Pitre, Guadeloupe, 97118, France"
+ },
+ {
+  "id": "ilet-chancel",
+  "nom": {
+   "fr": "Îlet Chancel (iguanes)",
+   "en": "Îlet Chancel (iguanas)"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer",
+   "faune"
+  ],
+  "lat": 14.69338,
+  "lon": -60.88698,
+  "osm": "Ilet Chancel, Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "ilet-madame",
+  "nom": {
+   "fr": "Îlet Madame",
+   "en": "Îlet Madame"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 14.67028,
+  "lon": -60.88263,
+  "osm": "Îlet Madame, Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "ilet-petite-martinique",
+  "nom": {
+   "fr": "Îlet Petite Martinique",
+   "en": "Îlet Petite Martinique"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 14.68595,
+  "lon": -60.90985,
+  "osm": "Îlet Petite Martinique, Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "ilet-la-grotte",
+  "nom": {
+   "fr": "Îlet La Grotte",
+   "en": "Îlet La Grotte"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 14.68804,
+  "lon": -60.88337,
+  "osm": "Îlet la Grotte, Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "ilet-boisseau",
+  "nom": {
+   "fr": "Îlet Boisseau (interdit, vue du bateau)",
+   "en": "Îlet Boisseau (no landing, view from the boat)"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 14.67408,
+  "lon": -60.88034,
+  "osm": "Îlet Boisseau, Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "ilet-loup-garou",
+  "nom": {
+   "fr": "Îlet Loup Garou (protégé)",
+   "en": "Îlet Loup Garou (protected)"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "mer"
+  ],
+  "lat": 14.68243,
+  "lon": -60.84836,
+  "osm": "Îlet Loup-Garou, Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "savane-petrifications",
+  "nom": {
+   "fr": "Savane des Pétrifications",
+   "en": "Savane des Pétrifications"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "volcans",
+   "randonnees"
+  ],
+  "lat": 14.4001,
+  "lon": -60.85943,
+  "osm": "Savane des Pétrifications, Sentier des Caps, Sainte-Anne, Le Marin, Martinique, 97227, Fra"
+ },
+ {
+  "id": "le-robert",
+  "nom": {
+   "fr": "Le Robert (échouages de sargasses)",
+   "en": "Le Robert (sargassum strandings)"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "sargasses",
+   "mer"
+  ],
+  "lat": 14.67761,
+  "lon": -60.93902,
+  "osm": "Le Robert, La Trinité, Martinique, 97231, France"
+ },
+ {
+  "id": "capesterre-mg",
+  "nom": {
+   "fr": "Capesterre-de-Marie-Galante (barrage anti-sargasses)",
+   "en": "Capesterre-de-Marie-Galante (sargassum boom)"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "sargasses"
+  ],
+  "lat": 15.89275,
+  "lon": -61.22159,
+  "osm": "Capesterre-de-Marie-Galante, Pointe-à-Pitre, Guadeloupe, 97140, France"
+ },
+ {
+  "id": "grands-fonds",
+  "nom": {
+   "fr": "Les Grands-Fonds (jeux de veillée)",
+   "en": "Les Grands-Fonds (wake games)"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "jeux"
+  ],
+  "lat": 16.33341,
+  "lon": -61.34629,
+  "osm": "Rue des Grands-Fonds, Le Moule, Cité Sergent, L'Autre Bord, Le Moule, Pointe-à-Pitre, Guad"
+ },
+ {
+  "id": "morne-vert",
+  "nom": {
+   "fr": "Le Morne-Vert",
+   "en": "Le Morne-Vert"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes",
+   "combats"
+  ],
+  "lat": 14.70624,
+  "lon": -61.1446,
+  "osm": "Le Morne-Vert, Saint-Pierre, Martinique, 97226, France"
+ },
+ {
+  "id": "anses-arlet",
+  "nom": {
+   "fr": "Les Anses-d’Arlet",
+   "en": "Les Anses-d’Arlet"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.49085,
+  "lon": -61.08015,
+  "osm": "Église Saint-Henri, Rue Président Kennedy, Les Anses d'Arlet, Les Anses-d'Arlet, Le Marin,"
+ },
+ {
+  "id": "fonds-st-denis",
+  "nom": {
+   "fr": "Fonds-Saint-Denis",
+   "en": "Fonds-Saint-Denis"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.71869,
+  "lon": -61.10788,
+  "osm": "Fonds-Saint-Denis, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "saint-esprit",
+  "nom": {
+   "fr": "Saint-Esprit",
+   "en": "Saint-Esprit"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.56227,
+  "lon": -60.93269,
+  "osm": "Saint-Esprit, Le Marin, Martinique, 97270, France"
+ },
+ {
+  "id": "case-pilote",
+  "nom": {
+   "fr": "Case-Pilote",
+   "en": "Case-Pilote"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes",
+   "transports"
+  ],
+  "lat": 14.64413,
+  "lon": -61.13734,
+  "osm": "Case-Pilote, Saint-Pierre, Martinique, 97222, France"
+ },
+ {
+  "id": "carbet",
+  "nom": {
+   "fr": "Le Carbet",
+   "en": "Le Carbet"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes",
+   "faune"
+  ],
+  "lat": 14.71221,
+  "lon": -61.18343,
+  "osm": "Le Carbet, Saint-Pierre, Martinique, 97221, France"
+ },
+ {
+  "id": "sainte-anne-mq",
+  "nom": {
+   "fr": "Sainte-Anne (Martinique)",
+   "en": "Sainte-Anne (Martinique)"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.43471,
+  "lon": -60.87981,
+  "osm": "Sainte-Anne, Le Marin, Martinique, 97227, France"
+ },
+ {
+  "id": "basse-terre",
+  "nom": {
+   "fr": "Basse-Terre",
+   "en": "Basse-Terre"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "communes_gp"
+  ],
+  "lat": 15.99555,
+  "lon": -61.72973,
+  "osm": "Cathédrale Notre-Dame-de-Guadeloupe, Passage des Frères Ploermel, Saint-François, Sur le M"
+ },
+ {
+  "id": "pointe-a-pitre",
+  "nom": {
+   "fr": "Pointe-à-Pitre",
+   "en": "Pointe-à-Pitre"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "communes_gp",
+   "combats"
+  ],
+  "lat": 16.239,
+  "lon": -61.53442,
+  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue Lamartine, Centre-Ville, Pointe-à-Pitre, Guadel"
+ },
+ {
+  "id": "gosier",
+  "nom": {
+   "fr": "Le Gosier et son îlet",
+   "en": "Le Gosier and its islet"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "communes_gp"
+  ],
+  "lat": 16.19912,
+  "lon": -61.49147,
+  "osm": "Îlet du Gosier, Périnet, Le Gosier, Pointe-à-Pitre, Guadeloupe, 97190, France"
+ },
+ {
+  "id": "sainte-anne-gp",
+  "nom": {
+   "fr": "Sainte-Anne (Guadeloupe)",
+   "en": "Sainte-Anne (Guadeloupe)"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "communes_gp"
+  ],
+  "lat": 16.22568,
+  "lon": -61.38591,
+  "osm": "Sainte-Anne, Pointe-à-Pitre, Guadeloupe, 97180, France"
+ },
+ {
+  "id": "deshaies",
+  "nom": {
+   "fr": "Deshaies",
+   "en": "Deshaies"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "communes_gp"
+  ],
+  "lat": 16.30616,
+  "lon": -61.7939,
+  "osm": "Deshaies, Basse-Terre, Guadeloupe, 97126, France"
+ },
+ {
+  "id": "saint-louis-mg",
+  "nom": {
+   "fr": "Saint-Louis de Marie-Galante",
+   "en": "Saint-Louis, Marie-Galante"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "combats"
+  ],
+  "lat": 15.954,
+  "lon": -61.3167,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "saint-pierre",
+  "nom": {
+   "fr": "Saint-Pierre",
+   "en": "Saint-Pierre"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "combats",
+   "revoltes",
+   "faune"
+  ],
+  "lat": 14.77167,
+  "lon": -61.17743,
+  "osm": "Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "aeroport-mq",
+  "nom": {
+   "fr": "Aéroport Martinique Aimé-Césaire",
+   "en": "Martinique Aimé-Césaire airport"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.5908,
+  "lon": -61.003,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "pointe-simon",
+  "nom": {
+   "fr": "Pointe Simon (TCSP, navettes, croisière)",
+   "en": "Pointe Simon (TCSP, shuttles, cruises)"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.60126,
+  "lon": -61.07518,
+  "osm": "Pointe Simon, Fort-de-France, Martinique, 97200, France"
+ },
+ {
+  "id": "tcsp-almadies",
+  "nom": {
+   "fr": "Terminus TCSP Almadies Bô Kannal",
+   "en": "Almadies Bô Kannal TCSP terminus"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.60309,
+  "lon": -61.07417,
+  "osm": "Almadies Bô Kannal, Boulevard Léopold Bissold, Pointe Simon, Fort-de-France, Martinique, 9"
+ },
+ {
+  "id": "tcsp-carrere",
+  "nom": {
+   "fr": "Terminus TCSP Carrère",
+   "en": "Carrère TCSP terminus"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.59577,
+  "lon": -60.98386,
+  "osm": "Carrère, N 5, Le Lamentin, Fort-de-France, Martinique, 97232, France"
+ },
+ {
+  "id": "tcsp-mahault",
+  "nom": {
+   "fr": "Terminus TCSP Mahault",
+   "en": "Mahault TCSP terminus"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.61829,
+  "lon": -61.00454,
+  "osm": "Mahault, N 1, Le Lamentin, Fort-de-France, Martinique, 97232, France"
+ },
+ {
+  "id": "navette-trois-ilets",
+  "nom": {
+   "fr": "Navette : bourg des Trois-Îlets",
+   "en": "Shuttle: Les Trois-Îlets village"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.53877,
+  "lon": -61.03354,
+  "osm": "Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+ },
+ {
+  "id": "navette-pointe-bout",
+  "nom": {
+   "fr": "Navette : Pointe du Bout",
+   "en": "Shuttle: Pointe du Bout"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.55721,
+  "lon": -61.05188,
+  "osm": "La Pointe du Bout, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+ },
+ {
+  "id": "navette-anse-mitan",
+  "nom": {
+   "fr": "Navette : Anse Mitan",
+   "en": "Shuttle: Anse Mitan"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.55225,
+  "lon": -61.05356,
+  "osm": "Plage de l'Anse Mitan, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+ },
+ {
+  "id": "navette-anse-ane",
+  "nom": {
+   "fr": "Navette : Anse à l’Âne",
+   "en": "Shuttle: Anse à l’Âne"
+  },
+  "ile": "m",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 14.53616,
+  "lon": -61.06728,
+  "osm": "Anse à l'Ane, Papias, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+ },
+ {
+  "id": "aeroport-gp",
+  "nom": {
+   "fr": "Aéroport Guadeloupe Maryse Condé",
+   "en": "Guadeloupe Maryse Condé airport"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 16.2647,
+  "lon": -61.5256,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "bergevin",
+  "nom": {
+   "fr": "Gare maritime de Bergevin",
+   "en": "Bergevin ferry terminal"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 16.24102,
+  "lon": -61.54139,
+  "osm": "Gare Maritime de Bergevin, Quai 1, Gare maritime, Pointe-à-Pitre, Guadeloupe, 97110, Franc"
+ },
+ {
+  "id": "dubouchage",
+  "nom": {
+   "fr": "Pôle de Dubouchage (Karu’Lis)",
+   "en": "Dubouchage hub (Karu’Lis)"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 16.23516,
+  "lon": -61.53386,
+  "osm": "Rue Dubouchage, Centre-Ville, Pointe-à-Pitre, Guadeloupe, 97110, France"
+ },
+ {
+  "id": "saint-francois",
+  "nom": {
+   "fr": "Gare routière et maritime de Saint-François",
+   "en": "Saint-François bus and ferry station"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 16.25225,
+  "lon": -61.26729,
+  "osm": "Marina de Saint-François, Avenue Félix Proto, Saint-François, Pointe-à-Pitre, Guadeloupe, "
+ },
+ {
+  "id": "trois-rivieres",
+  "nom": {
+   "fr": "Embarcadère de Trois-Rivières (vers Les Saintes)",
+   "en": "Trois-Rivières pier (to Les Saintes)"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 15.96184,
+  "lon": -61.65986,
+  "osm": "Chemin de l'Embarcadère, Grand Anse, Trois-Rivières, Basse-Terre, Guadeloupe, 97114, Franc"
+ },
+ {
+  "id": "grand-bourg",
+  "nom": {
+   "fr": "Port de Grand-Bourg (Marie-Galante)",
+   "en": "Grand-Bourg harbour (Marie-Galante)"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 15.88119,
+  "lon": -61.31625,
+  "osm": "gare maritime de grand-bourg, Boulevard de la Caraïbe, Grand Bourg, Grand-Bourg, Pointe-à-"
+ },
+ {
+  "id": "aerodrome-mg",
+  "nom": {
+   "fr": "Aérodrome de Marie-Galante",
+   "en": "Marie-Galante airfield"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 15.8686,
+  "lon": -61.2722,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "mouillage-tdh",
+  "nom": {
+   "fr": "Le Mouillage, Terre-de-Haut (Les Saintes)",
+   "en": "Le Mouillage, Terre-de-Haut (Les Saintes)"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports",
+   "faune"
+  ],
+  "lat": 15.86807,
+  "lon": -61.58215,
+  "osm": "Terre-de-Haut, Basse-Terre, Guadeloupe, 97137, France"
+ },
+ {
+  "id": "beausejour",
+  "nom": {
+   "fr": "Beauséjour (La Désirade)",
+   "en": "Beauséjour (La Désirade)"
+  },
+  "ile": "g",
+  "cat": "transport",
+  "rub": [
+   "transports"
+  ],
+  "lat": 16.30371,
+  "lon": -61.07392,
+  "osm": "Beauséjour, La Désirade, Pointe-à-Pitre, Guadeloupe, 97127, France"
+ },
+ {
+  "id": "beauport",
+  "nom": {
+   "fr": "Ancienne usine de Beauport",
+   "en": "Former Beauport factory"
+  },
+  "ile": "g",
+  "cat": "hist",
+  "rub": [
+   "transports"
+  ],
+  "lat": 16.41613,
+  "lon": -61.51381,
+  "osm": "Beauport, Port-Louis, Pointe-à-Pitre, Guadeloupe, 97117, France"
+ }
+]

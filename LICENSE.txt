@@ -1,0 +1,9 @@
+Zantiy
+Copyright (c) 2026 Studio Nébulis. Tous droits réservés. All rights reserved.
+
+Le code de Zantiy, ses textes, ses dessins et son interface ne peuvent être copiés, modifiés ni
+redistribués sans l'accord écrit de Studio Nébulis (studio.nebulis@gmail.com).
+
+Les éléments de tiers gardent leur propre licence : photos, portraits et images d'archives
+(Wikimedia Commons, licence de chacun dans credits.html), fonds de carte et données
+OpenStreetMap (ODbL), bibliothèques et polices (licences.html).
