@@ -1401,6 +1401,7 @@
   "ile": "m",
   "cat": "ville",
   "rub": [
+   "communes",
    "combats",
    "revoltes",
    "faune"
