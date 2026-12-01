@@ -116,7 +116,8 @@
   "cat": "site",
   "rub": [
    "sites",
-   "pelee"
+   "pelee",
+   "communes"
   ],
   "lat": 14.74687,
   "lon": -61.17601,
@@ -1926,6 +1927,38 @@
   "lat": 14.74124,
   "lon": -61.17619,
   "osm": "Place Bertin, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "cachot-cyparis",
+  "nom": {
+   "fr": "Cachot de Cyparis",
+   "en": "Cell of Cyparis"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "communes",
+   "sites"
+  ],
+  "lat": 14.74719,
+  "lon": -61.17597,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "cathedrale-sp",
+  "nom": {
+   "fr": "Cathédrale du Mouillage (Saint-Pierre)",
+   "en": "Mouillage cathedral (Saint-Pierre)"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "communes",
+   "sites"
+  ],
+  "lat": 14.74046,
+  "lon": -61.17545,
+  "osm": "coordonnées données (Wikipédia)"
  },
  {
   "id": "basse-pointe",

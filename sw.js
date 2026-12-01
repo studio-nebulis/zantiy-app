@@ -2,7 +2,7 @@
 // Page d'accueil : rÃ©seau d'abord, pour qu'une nouvelle version s'affiche dÃ¨s son arrivÃ©e.
 // Le reste : rÃ©ponse immÃ©diate depuis le cache, mise Ã  jour en arriÃ¨re-plan.
 // Changer CACHE Ã  chaque publication : l'ancien cache (vieux fichiers compris) est effacÃ©.
-const CACHE = 'zantiy-20261201T2155';
+const CACHE = 'zantiy-20261201T2242';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
