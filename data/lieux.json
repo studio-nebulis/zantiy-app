@@ -804,7 +804,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
+  "osm": "Fort Desaix, Route du Général Brosset, Berges de Briant, Fort-de-France, Martinique, 97200"
  },
  {
   "id": "savane-fdf",
@@ -1988,6 +1988,21 @@
   ],
   "lat": 14.82055,
   "lon": -61.13172,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "le-lorrain",
+  "nom": {
+   "fr": "Le Lorrain",
+   "en": "Le Lorrain"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.8167,
+  "lon": -61.0667,
   "osm": "coordonnées données (Wikipédia)"
  },
  {
