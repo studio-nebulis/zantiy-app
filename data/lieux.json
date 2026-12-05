@@ -196,7 +196,7 @@
   ],
   "lat": 14.5328,
   "lon": -61.02312,
-  "osm": "Maison de la Canne, D 7, Vatable, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+  "osm": "Maison de la Canne, D 7, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
  },
  {
   "id": "savane",
@@ -804,7 +804,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Impasse du Lieutenant Lapeyre, Fort-de-France, Martinique, 97200, France"
+  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
  },
  {
   "id": "savane-fdf",
@@ -1328,7 +1328,7 @@
   ],
   "lat": 16.239,
   "lon": -61.53442,
-  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue Lamartine, Centre-Ville, Pointe-à-Pitre, Guadel"
+  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue de la Place de l'Église, Centre-Ville, Pointe-à"
  },
  {
   "id": "gosier",
@@ -1958,6 +1958,36 @@
   ],
   "lat": 14.74046,
   "lon": -61.17545,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "ajoupa-bouillon",
+  "nom": {
+   "fr": "L’Ajoupa-Bouillon",
+   "en": "L’Ajoupa-Bouillon"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.8167,
+  "lon": -61.1167,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "gorges-falaise",
+  "nom": {
+   "fr": "Gorges de la Falaise",
+   "en": "Falaise gorges"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.82055,
+  "lon": -61.13172,
   "osm": "coordonnées données (Wikipédia)"
  },
  {
