@@ -88,7 +88,7 @@
   ],
   "lat": 14.60533,
   "lon": -61.07192,
-  "osm": "Grand Marché, Rue Isambert, Pointe Simon, Fort-de-France, Martinique, 97200, France"
+  "osm": "Grand Marché, Rue Blénac, Pointe Simon, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "memorial-1902",
@@ -769,7 +769,8 @@
   "ile": "m",
   "cat": "ville",
   "rub": [
-   "faune"
+   "faune",
+   "volcans"
   ],
   "lat": 14.80171,
   "lon": -61.22434,
@@ -804,7 +805,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Route du Général Brosset, Berges de Briant, Fort-de-France, Martinique, 97200"
+  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
  },
  {
   "id": "savane-fdf",
@@ -848,8 +849,8 @@
   "rub": [
    "fanon"
   ],
-  "lat": 14.60256,
-  "lon": -61.07746,
+  "lat": 14.60343,
+  "lon": -61.07598,
   "osm": "Lycée Schoelcher, Boulevard Robert Attuly, Pointe Simon, Fort-de-France, Martinique, 97200"
  },
  {
@@ -1328,7 +1329,7 @@
   ],
   "lat": 16.239,
   "lon": -61.53442,
-  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue de la Place de l'Église, Centre-Ville, Pointe-à"
+  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue Lamartine, Centre-Ville, Pointe-à-Pitre, Guadel"
  },
  {
   "id": "gosier",
@@ -2003,6 +2004,21 @@
   ],
   "lat": 14.8167,
   "lon": -61.0667,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "riviere-precheur",
+  "nom": {
+   "fr": "Rivière du Prêcheur, pont et alerte aux lahars",
+   "en": "Prêcheur river, bridge and lahar alert"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "volcans"
+  ],
+  "lat": 14.803,
+  "lon": -61.2254,
   "osm": "coordonnées données (Wikipédia)"
  },
  {
