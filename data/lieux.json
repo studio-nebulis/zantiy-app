@@ -132,7 +132,8 @@
   "ile": "m",
   "cat": "site",
   "rub": [
-   "sites"
+   "sites",
+   "communes"
   ],
   "lat": 14.83141,
   "lon": -61.22402,
@@ -304,7 +305,8 @@
   "ile": "m",
   "cat": "rando",
   "rub": [
-   "randonnees"
+   "randonnees",
+   "communes"
   ],
   "lat": 14.84734,
   "lon": -61.20829,
@@ -769,6 +771,7 @@
   "ile": "m",
   "cat": "ville",
   "rub": [
+   "communes",
    "faune",
    "volcans"
   ],
@@ -805,7 +808,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
+  "osm": "Fort Desaix, Route du Général Brosset, Berges de Briant, Fort-de-France, Martinique, 97200"
  },
  {
   "id": "savane-fdf",
@@ -849,8 +852,8 @@
   "rub": [
    "fanon"
   ],
-  "lat": 14.60343,
-  "lon": -61.07598,
+  "lat": 14.60256,
+  "lon": -61.07746,
   "osm": "Lycée Schoelcher, Boulevard Robert Attuly, Pointe Simon, Fort-de-France, Martinique, 97200"
  },
  {
@@ -1329,7 +1332,7 @@
   ],
   "lat": 16.239,
   "lon": -61.53442,
-  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue Lamartine, Centre-Ville, Pointe-à-Pitre, Guadel"
+  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue de la Place de l'Église, Centre-Ville, Pointe-à"
  },
  {
   "id": "gosier",
@@ -2019,6 +2022,36 @@
   ],
   "lat": 14.803,
   "lon": -61.2254,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "eglise-precheur",
+  "nom": {
+   "fr": "Église Saint-Joseph (Le Prêcheur)",
+   "en": "Saint-Joseph church, Le Prêcheur"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.8014,
+  "lon": -61.2243,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "phare-precheur",
+  "nom": {
+   "fr": "Phare du Prêcheur",
+   "en": "Le Prêcheur lighthouse"
+  },
+  "ile": "m",
+  "cat": "site",
+  "rub": [
+   "communes"
+  ],
+  "lat": 14.80186,
+  "lon": -61.22582,
   "osm": "coordonnées données (Wikipédia)"
  },
  {
