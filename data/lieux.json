@@ -2055,6 +2055,22 @@
   "osm": "coordonnées données (Wikipédia)"
  },
  {
+  "id": "anse-ceron",
+  "nom": {
+   "fr": "Anse Céron",
+   "en": "Anse Céron"
+  },
+  "ile": "m",
+  "cat": "mer",
+  "rub": [
+   "communes",
+   "mer"
+  ],
+  "lat": 14.8334,
+  "lon": -61.22424,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
   "id": "basse-pointe",
   "nom": {
    "fr": "Basse-Pointe",
