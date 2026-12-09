@@ -88,7 +88,7 @@
   ],
   "lat": 14.60533,
   "lon": -61.07192,
-  "osm": "Grand Marché, Rue Blénac, Pointe Simon, Fort-de-France, Martinique, 97200, France"
+  "osm": "Grand Marché, Rue Isambert, Pointe Simon, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "memorial-1902",
@@ -808,7 +808,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Route du Général Brosset, Berges de Briant, Fort-de-France, Martinique, 97200"
+  "osm": "Fort Desaix, Impasse du Lieutenant Lapeyre, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "savane-fdf",
@@ -852,8 +852,8 @@
   "rub": [
    "fanon"
   ],
-  "lat": 14.60256,
-  "lon": -61.07746,
+  "lat": 14.60343,
+  "lon": -61.07598,
   "osm": "Lycée Schoelcher, Boulevard Robert Attuly, Pointe Simon, Fort-de-France, Martinique, 97200"
  },
  {
@@ -912,9 +912,9 @@
   "rub": [
    "revoltes"
   ],
-  "lat": 16.04134,
-  "lon": -61.69555,
-  "osm": "Matouba, Saint-Claude, Basse-Terre, Guadeloupe, 97120, France"
+  "lat": 16.0346,
+  "lon": -61.69862,
+  "osm": "coordonnées données (Wikipédia)"
  },
  {
   "id": "place-victoire",
@@ -2068,6 +2068,21 @@
   ],
   "lat": 14.8334,
   "lon": -61.22424,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "statue-solitude",
+  "nom": {
+   "fr": "Statue de la Mulâtresse Solitude (Les Abymes)",
+   "en": "Statue of the Mulâtresse Solitude (Les Abymes)"
+  },
+  "ile": "g",
+  "cat": "hist",
+  "rub": [
+   "revoltes"
+  ],
+  "lat": 16.24718,
+  "lon": -61.52899,
   "osm": "coordonnées données (Wikipédia)"
  },
  {
