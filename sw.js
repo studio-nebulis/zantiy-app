@@ -1,8 +1,8 @@
-// Cache simple, mÃªme principe que Nebula Sky : l'appli reste disponible hors rÃ©seau.
-// Page d'accueil : rÃ©seau d'abord, pour qu'une nouvelle version s'affiche dÃ¨s son arrivÃ©e.
-// Le reste : rÃ©ponse immÃ©diate depuis le cache, mise Ã  jour en arriÃ¨re-plan.
-// Changer CACHE Ã  chaque publication : l'ancien cache (vieux fichiers compris) est effacÃ©.
-const CACHE = 'zantiy-20261211T0945';
+// Cache simple, mÃƒÂªme principe que Nebula Sky : l'appli reste disponible hors rÃƒÂ©seau.
+// Page d'accueil : rÃƒÂ©seau d'abord, pour qu'une nouvelle version s'affiche dÃƒÂ¨s son arrivÃƒÂ©e.
+// Le reste : rÃƒÂ©ponse immÃƒÂ©diate depuis le cache, mise ÃƒÂ  jour en arriÃƒÂ¨re-plan.
+// Changer CACHE ÃƒÂ  chaque publication : l'ancien cache (vieux fichiers compris) est effacÃƒÂ©.
+const CACHE = 'zantiy-20261211T1021';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
@@ -20,7 +20,7 @@ self.addEventListener('fetch', (e) => {
       if (res.ok) e.waitUntil(cache.put(req, res.clone()));
       return res;
     }).catch(() => cached || Response.error());
-    // Page d'accueil : la version du rÃ©seau d'abord.
+    // Page d'accueil : la version du rÃƒÂ©seau d'abord.
     if (req.mode === 'navigate') return fresh;
     return cached || fresh;
   }));
