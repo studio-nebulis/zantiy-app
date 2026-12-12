@@ -88,7 +88,7 @@
   ],
   "lat": 14.60533,
   "lon": -61.07192,
-  "osm": "Grand Marché, Rue Isambert, Pointe Simon, Fort-de-France, Martinique, 97200, France"
+  "osm": "Grand Marché, Rue Blénac, Pointe Simon, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "memorial-1902",
@@ -773,7 +773,8 @@
   "rub": [
    "communes",
    "faune",
-   "volcans"
+   "volcans",
+   "revoltes"
   ],
   "lat": 14.80171,
   "lon": -61.22434,
@@ -804,11 +805,12 @@
   "ile": "m",
   "cat": "hist",
   "rub": [
-   "robert"
+   "robert",
+   "revoltes"
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Impasse du Lieutenant Lapeyre, Fort-de-France, Martinique, 97200, France"
+  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
  },
  {
   "id": "savane-fdf",
@@ -850,11 +852,59 @@
   "ile": "m",
   "cat": "hist",
   "rub": [
-   "fanon"
+   "fanon",
+   "robert"
   ],
   "lat": 14.60343,
   "lon": -61.07598,
   "osm": "Lycée Schoelcher, Boulevard Robert Attuly, Pointe Simon, Fort-de-France, Martinique, 97200"
+ },
+ {
+  "id": "la-mauny",
+  "nom": {
+   "fr": "Habitation La Mauny (Insurrection du Sud, 1870)",
+   "en": "La Mauny estate (Southern Insurrection, 1870)"
+  },
+  "ile": "m",
+  "cat": "hist",
+  "rub": [
+   "revoltes"
+  ],
+  "lat": 14.5063,
+  "lon": -60.9067,
+  "osm": "coordonnées données (Wikipédia)"
+ },
+ {
+  "id": "le-vauclin",
+  "nom": {
+   "fr": "Le Vauclin",
+   "en": "Le Vauclin"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes",
+   "revoltes"
+  ],
+  "lat": 14.54529,
+  "lon": -60.83989,
+  "osm": "Le Vauclin, Le Marin, Martinique, 97280, France"
+ },
+ {
+  "id": "riviere-salee",
+  "nom": {
+   "fr": "Rivière-Salée",
+   "en": "Rivière-Salée"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "communes",
+   "revoltes"
+  ],
+  "lat": 14.52767,
+  "lon": -60.97879,
+  "osm": "Rivière-Salée, Le Marin, Martinique, 97215, France"
  },
  {
   "id": "riviere-pilote",
@@ -1247,7 +1297,8 @@
   "ile": "m",
   "cat": "ville",
   "rub": [
-   "communes"
+   "communes",
+   "revoltes"
   ],
   "lat": 14.56227,
   "lon": -60.93269,
@@ -1296,7 +1347,8 @@
   "cat": "ville",
   "rub": [
    "communes",
-   "courses"
+   "courses",
+   "revoltes"
   ],
   "lat": 14.43471,
   "lon": -60.87981,
@@ -1332,7 +1384,7 @@
   ],
   "lat": 16.239,
   "lon": -61.53442,
-  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue de la Place de l'Église, Centre-Ville, Pointe-à"
+  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue Lamartine, Centre-Ville, Pointe-à-Pitre, Guadel"
  },
  {
   "id": "gosier",
@@ -1729,7 +1781,8 @@
   "cat": "ville",
   "rub": [
    "communes",
-   "courses"
+   "courses",
+   "revoltes"
   ],
   "lat": 14.46828,
   "lon": -60.92148,
@@ -1759,7 +1812,8 @@
   "ile": "m",
   "cat": "ville",
   "rub": [
-   "communes"
+   "communes",
+   "revoltes"
   ],
   "lat": 14.52518,
   "lon": -60.96242,
@@ -1942,7 +1996,8 @@
   "cat": "hist",
   "rub": [
    "communes",
-   "sites"
+   "sites",
+   "revoltes"
   ],
   "lat": 14.74719,
   "lon": -61.17597,
