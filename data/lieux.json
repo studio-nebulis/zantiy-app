@@ -88,7 +88,7 @@
   ],
   "lat": 14.60533,
   "lon": -61.07192,
-  "osm": "Grand Marché, Rue Blénac, Pointe Simon, Fort-de-France, Martinique, 97200, France"
+  "osm": "Grand Marché, Rue Antoine Siger, Pointe Simon, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "memorial-1902",
@@ -197,7 +197,7 @@
   ],
   "lat": 14.5328,
   "lon": -61.02312,
-  "osm": "Maison de la Canne, D 7, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+  "osm": "Maison de la Canne, D 7, Vatable, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
  },
  {
   "id": "savane",
@@ -810,7 +810,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Route du Général Mangin, Berges de Briant, Fort-de-France, Martinique, 97200,"
+  "osm": "Fort Desaix, Impasse du Sergent Bobillot, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "savane-fdf",
@@ -1384,7 +1384,7 @@
   ],
   "lat": 16.239,
   "lon": -61.53442,
-  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue Lamartine, Centre-Ville, Pointe-à-Pitre, Guadel"
+  "osm": "Cathédrale Saint-Pierre-et-Saint-Paul, Rue de la Place de l'Église, Centre-Ville, Pointe-à"
  },
  {
   "id": "gosier",
@@ -1396,7 +1396,8 @@
   "cat": "ville",
   "rub": [
    "communes_gp",
-   "courses"
+   "courses",
+   "faune"
   ],
   "lat": 16.19912,
   "lon": -61.49147,
@@ -1418,6 +1419,36 @@
   "lat": 16.22568,
   "lon": -61.38591,
   "osm": "Sainte-Anne, Pointe-à-Pitre, Guadeloupe, 97180, France"
+ },
+ {
+  "id": "lamentin-mq",
+  "nom": {
+   "fr": "Le Lamentin (Martinique)",
+   "en": "Le Lamentin (Martinique)"
+  },
+  "ile": "m",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 14.61456,
+  "lon": -61.00181,
+  "osm": "Le Lamentin, Fort-de-France, Martinique, 97232, France"
+ },
+ {
+  "id": "lamentin-gp",
+  "nom": {
+   "fr": "Le Lamentin (Guadeloupe)",
+   "en": "Le Lamentin (Guadeloupe)"
+  },
+  "ile": "g",
+  "cat": "ville",
+  "rub": [
+   "faune"
+  ],
+  "lat": 16.27034,
+  "lon": -61.6303,
+  "osm": "Lamentin, Basse-Terre, Guadeloupe, 97129, France"
  },
  {
   "id": "deshaies",
