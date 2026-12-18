@@ -88,7 +88,7 @@
   ],
   "lat": 14.60533,
   "lon": -61.07192,
-  "osm": "Grand Marché, Rue Antoine Siger, Pointe Simon, Fort-de-France, Martinique, 97200, France"
+  "osm": "Grand Marché, Rue Blénac, Pointe Simon, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "memorial-1902",
@@ -197,7 +197,7 @@
   ],
   "lat": 14.5328,
   "lon": -61.02312,
-  "osm": "Maison de la Canne, D 7, Vatable, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
+  "osm": "Maison de la Canne, D 7, Les Trois-Îlets, Le Marin, Martinique, 97229, France"
  },
  {
   "id": "savane",
@@ -311,6 +311,21 @@
   "lat": 14.84734,
   "lon": -61.20829,
   "osm": "Anse Couleuvre, Le Prêcheur, Saint-Pierre, Martinique, 97250, France"
+ },
+ {
+  "id": "cascades-didier",
+  "nom": {
+   "fr": "Cascades de Didier (accès interdit)",
+   "en": "Didier waterfalls (no access)"
+  },
+  "ile": "m",
+  "cat": "rando",
+  "rub": [
+   "randonnees"
+  ],
+  "lat": 14.66074,
+  "lon": -61.09779,
+  "osm": "coordonnées données (Wikipédia)"
  },
  {
   "id": "anse-caritan",
@@ -810,7 +825,7 @@
   ],
   "lat": 14.61643,
   "lon": -61.06537,
-  "osm": "Fort Desaix, Impasse du Sergent Bobillot, Fort-de-France, Martinique, 97200, France"
+  "osm": "Fort Desaix, Impasse du Lieutenant Lapeyre, Fort-de-France, Martinique, 97200, France"
  },
  {
   "id": "savane-fdf",
@@ -855,8 +870,8 @@
    "fanon",
    "robert"
   ],
-  "lat": 14.60343,
-  "lon": -61.07598,
+  "lat": 14.60256,
+  "lon": -61.07746,
   "osm": "Lycée Schoelcher, Boulevard Robert Attuly, Pointe Simon, Fort-de-France, Martinique, 97200"
  },
  {
